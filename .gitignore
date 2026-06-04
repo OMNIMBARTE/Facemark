@@ -1,0 +1,30 @@
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Face database (user data - do not commit)
+db/
+
+# Attendance log (auto-generated)
+attendance_log.csv
+
+# Temp files created during login
+temp.jpg
+
+# Logs folder
+logs
+
+# Environment
+.env
+venv/
+.venv/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Videos/media
+*.mp4
+*.avi
+*.mov
